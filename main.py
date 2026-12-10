@@ -1,9 +1,14 @@
 #!/usr/bin/env python3
-"""Write the entry text to /output/entry.txt."""
+"""Write the mom-line entry to /output/entry.txt."""
 
 import os
 
-ENTRY = "Text me when you get there — and don't say 'almost' while you're still on the couch in your socks looking for your keys."
+# One specific, familiar line: the check-in text, with the tell that
+# "almost" really means still at home.
+ENTRY = (
+    "Text me when you get there — and don't say 'almost' while you're "
+    "still on the couch in your socks, hunting for your keys."
+)
 
 
 def main() -> None:
